@@ -11,8 +11,7 @@ public class GCD {
             int rem=m%n;
                 m=n;
                 n=rem;
-            
-
+        
         }
         return m;
 
